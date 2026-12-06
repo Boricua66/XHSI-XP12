@@ -1,0 +1,16 @@
+XHSI XP12 Community Edition - Font provenance
+
+Candidate date: 2026-12-05T21:33:29.0297211-07:00
+Protected XHSI baseline: 9411be0597ca1b82b4b5f84d46e8af9c949da0f0
+Font distribution: https://github.com/google/fonts
+Distribution revision: 4662aa00aa3cbe69de11428b65ead922c2ab9683
+Original font project: https://github.com/polarsys/b612
+Font copyright: Copyright 2012 The B612 Project Authors
+License: SIL Open Font License 1.1
+Font modification: None
+
+The inherited AircraftCDU and AircraftInstruments fonts
+are excluded from this candidate source tree and build.
+
+This is a local engineering candidate, not a public release.
+Inherited graphics and logos remain subject to review.

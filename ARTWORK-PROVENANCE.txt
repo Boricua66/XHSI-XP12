@@ -1,0 +1,49 @@
+XHSI XP12 Community Edition - Artwork provenance
+
+Updated: 2026-12-05T22:07:16.8653908-07:00
+
+Original icon and annunciator generator:
+tools/graphics/CommunityGraphics.java
+
+Original CDU panel generator:
+tools/graphics/CommunityCduPanels.java
+
+All fourteen inherited PNG resources have been removed
+or independently replaced.
+
+The seven replacement CDU panels derive their functional
+geometry from existing GPL-covered ClickRegion definitions.
+
+No inherited image pixels are used in the generators.
+
+Generator and original artwork distribution:
+GPL-2.0-or-later
+
+B612 font used for labels under SIL OFL 1.1.
+Font files remain unmodified.
+
+Existing simulator command mappings and annunciator
+activation conditions are preserved.
+
+This remains a local engineering candidate.
+Live interaction acceptance is outstanding.
+UFMC correction, 2026-12-05:
+
+Native command definitions:
+Zero = 56, Clear = 67, Delete = 54.
+
+The inherited mouse mappings were already correct
+and have been preserved.
+
+The inherited keyboard handler reversed zero and
+clear. Those two assignments have been corrected.
+
+The panel generator incorrectly applied XFMC command
+label semantics to UFMC. This has been corrected.
+
+The initial correction attempt stopped before making
+source modifications due to an incorrect assumption
+about the inherited mouse mappings.
+
+Native plugin source and binary remain unchanged.
+Live UFMC interaction testing remains outstanding.

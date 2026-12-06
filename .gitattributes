@@ -1,0 +1,11 @@
+# XHSI development line-ending standards
+*.c text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.java text eol=lf
+*.ps1 text eol=lf
+*.md text eol=lf
+.gitattributes text eol=lf
+
+# Preserve release source and installer checksums.
+* -text -filter -ident -working-tree-encoding

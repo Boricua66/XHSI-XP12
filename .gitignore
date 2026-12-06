@@ -1,0 +1,12 @@
+*.class
+*.obj
+*.pdb
+*.dll
+*.xpl
+*.jar
+*.log
+*.zip
+XHSI.properties
+java-path.txt
+Build/
+Evidence/
