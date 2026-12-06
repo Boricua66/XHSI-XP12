@@ -34,3 +34,8 @@ From regular Windows PowerShell 5.1, for developers only:
     & ([scriptblock]::Create((Get-Content .\build-setup.ps1 -Raw))) -SourceRoot (Get-Location).Path -OutputExe "C:\Build\Setup.exe"
 
 Place Setup.exe beside Application, Installer, Plugin and the other release package directories. No administrator access or Visual Studio IDE is needed for this build if the .NET Framework compiler is present. The executable is unsigned. The complete front-end source and manifest are included. The existing application and native plugin binaries are unchanged from Beta 1.
+
+## Beta 2.1 correction (December 6, 2026)
+
+
+The Java application and setup executable were rebuilt from the version-corrected source. Installer integrity pins were updated for the new JAR; the native plugin is unchanged.

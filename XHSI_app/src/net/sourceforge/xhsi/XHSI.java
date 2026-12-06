@@ -2,7 +2,8 @@
  * XHSI XP12 Community Edition
  * XP12 modernization project: Boricua66
  * Modified from upstream XHSI revision 457.
- * Last recorded development change: 2026-11-30.
+ * Last recorded development change: 2026-12-06.
+ * Corrected the community release identification; no avionics changes.
  * Existing copyright and license notices are preserved.
  */
 
@@ -91,7 +92,7 @@ import net.sourceforge.xhsi.util.XHSILogFormatter;
 public class XHSI implements ActionListener {
 
 
-    public static final String RELEASE = "2.0 Beta 12 Alpha 12 - XP12 v1.0";
+    public static final String RELEASE = "XP12 Community Edition v1.0 Beta 2.1";
     public static final int EXPECTED_PLUGIN = 20012;
 
 

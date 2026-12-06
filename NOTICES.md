@@ -143,8 +143,7 @@ The stock X-Plane CDU improvements have been live-tested.
 Equivalent live compatibility with every third-party
 aircraft and CDU implementation has not been established.
 
-This source tree is a release preparation workspace.
-Public distribution has not yet been authorized.
+The Community Edition is publicly distributed under its applicable licenses.
 
 Historical personal-release documents are retained for
 engineering reference and must not be confused with the
@@ -163,3 +162,8 @@ limitations remain in effect.
 ## Graphical installer (Beta 2)
 
 The new Windows setup front end, build script and application manifest were added on December 6, 2026, under GPL-2.0-or-later. The existing installer and launcher components, Java application, and native plugin are unchanged from Beta 1. The new preferred source files are tools/installer/Setup.cs, tools/installer/Setup.manifest and build-setup.ps1.
+
+## Version identification correction (Beta 2.1)
+
+
+December 6, 2026: corrected the Java application release string and graphical setup version labels; regenerated the Java application, setup executable and installer integrity pins. All original attribution, resource licenses and native plugin functionality are preserved.

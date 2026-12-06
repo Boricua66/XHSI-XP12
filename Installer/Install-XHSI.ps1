@@ -1,3 +1,4 @@
+# 2026-12-06: refreshed Beta 2.1 application integrity pins.
 # 2026-12-06: refreshed beta component integrity pins.
 # XHSI XP12 Community Edition
 # XP12 modernization project: Boricua66
@@ -58,7 +59,7 @@ $AppScript = "$PackageRoot\Installer\Install-Application.ps1"
 
 $Expected = @{
     $PluginScript = "0932383F8F472E9447499AF4E7CA1743B19A3382B0B9E079F5D7FFB1D0C87ECA"
-    $AppScript = "CBC48843BCA5A39DA5347DD63E566601FC5CDC60C56575A720620EDDEB8ED10A"
+    $AppScript = "7C68E99CBE323184A0280D6CC59AB750286847366DC10480546D7D53949B0F48"
 }
 
 foreach ($Path in $Expected.Keys) {

@@ -1,5 +1,5 @@
 # XHSI XP12 Community Edition
-## Version 1.0 Beta 2
+## Version 1.0 Beta 2.1
 
 An independent modernization of XHSI revision 457
 for X-Plane 12, maintained by Boricua66.
@@ -87,3 +87,8 @@ https://sourceforge.net/projects/xhsi/
 
 For flight simulation only.
 Not for real-world navigation.
+
+### Beta 2.1 correction (December 6, 2026)
+
+
+Corrects the application window title, About dialog, startup version text and graphical setup identification to match the public release. No avionics or native plugin functionality changed. This release supersedes Beta 2.

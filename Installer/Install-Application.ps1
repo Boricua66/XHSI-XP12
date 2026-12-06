@@ -1,3 +1,4 @@
+# 2026-12-06: refreshed Beta 2.1 application integrity pins.
 # Community beta packaging, 2026-12-06: updated binary hashes.
 # XHSI XP12 Community Edition
 # XP12 modernization project: Boricua66
@@ -54,7 +55,7 @@ if (!(Test-Path -LiteralPath (Split-Path $InstallDir) -PathType Container)) {
 $Jar = "$PackageRoot\Application\XHSI-XP12-Community.jar"
 
 if ((Get-FileHash -LiteralPath $Jar).Hash -ne
-    "4CD4DD9AF7A3DBFE406A4999815337DD35ED15CF920C4ADD25A0C6F674504C73") {
+    "0BD3A364A0A15C68963F8A443710763A4319B1BF281F1373FEFD4391F01CFE15") {
     throw "Application payload integrity failure."
 }
 
@@ -166,7 +167,7 @@ try {
     )
 
     if ((Get-FileHash -LiteralPath "$Temporary\XHSI-XP12-Community.jar").Hash -ne
-        "4CD4DD9AF7A3DBFE406A4999815337DD35ED15CF920C4ADD25A0C6F674504C73") {
+        "0BD3A364A0A15C68963F8A443710763A4319B1BF281F1373FEFD4391F01CFE15") {
         throw "Installed application integrity failure."
     }
 

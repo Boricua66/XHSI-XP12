@@ -1,6 +1,7 @@
 /* XHSI XP12 Community Edition - graphical setup, added 2026-12-06.
  * SPDX-License-Identifier: GPL-2.0-or-later
- * Boricua66 project. The existing verified installer remains unchanged.
+ * Boricua66 project. Version identification corrected 2026-12-06.
+ * Existing installer behavior retained; application integrity pins refreshed.
  */
 using System;
 using System.Collections.Generic;
@@ -16,8 +17,8 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyTitle("XHSI XP12 Community Setup")]
 [assembly: AssemblyDescription("Graphical setup for XHSI XP12 Community Edition")]
 [assembly: AssemblyProduct("XHSI XP12 Community Edition")]
-[assembly: AssemblyVersion("1.0.0.2")]
-[assembly: AssemblyFileVersion("1.0.0.2")]
+[assembly: AssemblyVersion("1.0.2.1")]
+[assembly: AssemblyFileVersion("1.0.2.1")]
 
 namespace XhsiCommunitySetup {
     internal sealed class InstallOptions {
@@ -73,7 +74,7 @@ namespace XhsiCommunitySetup {
             object sync = new object();
             using (StreamWriter log = new StreamWriter(o.Log, false)) {
                 log.AutoFlush = true;
-                log.WriteLine("XHSI Community Beta 2 graphical setup: " + DateTime.Now.ToString("o"));
+                log.WriteLine("XHSI Community Beta 2.1 graphical setup: " + DateTime.Now.ToString("o"));
                 try {
                     Validate(o);
                     string powershell = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.System), @"WindowsPowerShell\v1.0\powershell.exe");
@@ -225,7 +226,7 @@ namespace XhsiCommunitySetup {
         internal bool InstallationSucceeded { get { return completed; } }
         public SetupForm(InstallOptions isolatedTest) {
             testOptions = isolatedTest;
-            Text = "XHSI XP12 Community Edition - Setup";
+            Text = "XHSI XP12 Community Edition v1.0 Beta 2.1 - Setup";
             StartPosition = FormStartPosition.CenterScreen;
             Font = new Font("Segoe UI", 10F);
             AutoScaleMode = AutoScaleMode.Dpi;
@@ -239,7 +240,7 @@ namespace XhsiCommunitySetup {
             Controls.Add(layout);
             Panel header = new Panel { Dock = DockStyle.Fill, BackColor = Color.FromArgb(21, 43, 66), Margin = new Padding(0) };
             Label heading = new Label { Text = "XHSI XP12 Community Edition", Font = new Font("Segoe UI", 20F, FontStyle.Bold), AutoSize = true, ForeColor = Color.White, Location = new Point(22, 15) };
-            Label subtitle = new Label { Text = "Version 1.0 Beta 2  |  Windows x64 setup", AutoSize = true, ForeColor = Color.FromArgb(196, 215, 232), Location = new Point(24, 56) };
+            Label subtitle = new Label { Text = "Version 1.0 Beta 2.1  |  Windows x64 setup", AutoSize = true, ForeColor = Color.FromArgb(196, 215, 232), Location = new Point(24, 56) };
             header.Controls.Add(heading); header.Controls.Add(subtitle); layout.Controls.Add(header, 0, 0);
             Panel scroll = new Panel { Dock = DockStyle.Fill, AutoScroll = true, Padding = new Padding(22, 16, 22, 12), Margin = new Padding(0) };
             fields.Dock = DockStyle.Top; fields.AutoSize = true; fields.AutoSizeMode = AutoSizeMode.GrowAndShrink;
