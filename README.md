@@ -1,5 +1,5 @@
 # XHSI XP12 Community Edition
-## Version 1.0 Beta 1
+## Version 1.0 Beta 2
 
 An independent modernization of XHSI revision 457
 for X-Plane 12, maintained by Boricua66.
@@ -41,33 +41,21 @@ Oracle Java 8 was used for live acceptance.
 Other Java distributions have not been independently
 live-tested by this project.
 
-### Installation
+### Installation (no PowerShell commands required)
 
-Extract the entire Windows release ZIP.
+1. Download the Windows x64 release ZIP from the GitHub Releases page.
+2. Extract the entire ZIP into a folder. Do not run Setup.exe from inside the ZIP.
+3. Close X-Plane and other XHSI instances.
+4. Double-click **Setup.exe** in the extracted folder.
+5. Select the X-Plane 12 folder, a new XHSI application folder, Java 8 x64 and the extracted GLOBE elevation-data folder. The wizard searches for Java and common simulator locations and includes dependency download links.
+6. Click **Install XHSI**. An existing different native plugin requires explicit upgrade consent. Retain the rollback information shown in the setup log.
+7. Start X-Plane, then launch XHSI from its desktop shortcut or installed folder. The passive launcher is also available in the installed folder.
 
-Close X-Plane and other XHSI instances.
+The existing verified installer performs dependency checks, integrity checks and deployment behind the graphical interface. No system-wide execution-policy change is required. Use a writable X-Plane directory and a new application folder. Setup does not automatically install Java, the Microsoft runtime or GLOBE data; download and extract these separately if needed. Select the folder containing a10g through p10g directly, not the ZIP itself.
 
-Open regular Windows PowerShell 5.1 in the extracted
-package directory.
+Setup.exe is unsigned. Windows may display an unknown-publisher or reputation warning. Verify that the package came from the project's GitHub release and matches the published SHA-256 checksum before deciding whether to run it.
 
-Run the following, replacing the example paths with
-your actual installation and dependency locations:
-
-    powershell.exe -NoProfile -File ".\Installer\Install-XHSI.ps1" -PackageRoot (Get-Location).Path -InstallDir "C:\XHSI-Community" -XPlaneDir "C:\X-Plane 12" -GlobeDir "C:\GLOBE\all10" -JavaExe "C:\Java\bin\java.exe"
-
-Choose a new application installation directory.
-
-An existing different XHSI native plugin requires
-explicit upgrade authorization using -AllowPluginUpgrade.
-Preserve the installer rollback information.
-
-Start X-Plane, then launch Launch-XHSI.cmd from the
-installed application directory.
-
-Use Launch-XHSI-Passive.cmd when another application
-controls weather acquisition.
-
-Do not run competing direct weather consumers.
+The advanced PowerShell installer is retained in the Installer folder for developers and troubleshooting. Regular users do not need it. Setup logs are available through the wizard's View setup log button after an installation attempt.
 
 ### Validation and known limitations
 

@@ -25,3 +25,12 @@ The tests and original artwork generators are retained.
 Historical private radar capture fixtures are not bundled.
 
 See LICENSE, NOTICES.md and LICENSES.
+## Graphical Windows setup (Beta 2)
+
+The graphical front end is built from tools/installer/Setup.cs and Setup.manifest using the Windows .NET Framework x64 C# compiler and Windows Forms. It invokes the existing installer without changing its component hashes.
+
+From regular Windows PowerShell 5.1, for developers only:
+
+    & ([scriptblock]::Create((Get-Content .\build-setup.ps1 -Raw))) -SourceRoot (Get-Location).Path -OutputExe "C:\Build\Setup.exe"
+
+Place Setup.exe beside Application, Installer, Plugin and the other release package directories. No administrator access or Visual Studio IDE is needed for this build if the .NET Framework compiler is present. The executable is unsigned. The complete front-end source and manifest are included. The existing application and native plugin binaries are unchanged from Beta 1.

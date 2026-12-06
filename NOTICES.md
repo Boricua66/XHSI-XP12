@@ -160,3 +160,6 @@ Not for real-world navigation.
 
 The applicable license disclaimers and warranty
 limitations remain in effect.
+## Graphical installer (Beta 2)
+
+The new Windows setup front end, build script and application manifest were added on December 6, 2026, under GPL-2.0-or-later. The existing installer and launcher components, Java application, and native plugin are unchanged from Beta 1. The new preferred source files are tools/installer/Setup.cs, tools/installer/Setup.manifest and build-setup.ps1.
