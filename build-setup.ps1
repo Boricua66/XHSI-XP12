@@ -12,7 +12,7 @@ $Compiler = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
 if (!(Test-Path -LiteralPath $Compiler -PathType Leaf)) { throw 'Windows .NET Framework x64 C# compiler not found.' }
 $Parent = Split-Path $OutputExe -Parent
 New-Item -ItemType Directory -Path $Parent -Force | Out-Null
-$Temp = Join-Path ([IO.Path]::GetTempPath()) ('XHSI-SetupBuild-' + [Guid]::NewGuid().ToString('N'))
+$Temp = Join-Path $Parent ('XHSI-SetupBuild-' + [Guid]::NewGuid().ToString('N'))
 New-Item -ItemType Directory -Path $Temp | Out-Null
 $CompilerArgs = @(
     '/nologo','/target:winexe','/platform:x64','/optimize+',
@@ -28,5 +28,5 @@ Get-Content -LiteralPath "$Temp\stderr.txt" | Out-Host
 if ($null -eq $P.ExitCode -or $P.ExitCode -ne 0 -or !(Test-Path -LiteralPath $OutputExe -PathType Leaf)) {
     throw "Graphical installer compilation failed. Compiler logs: $Temp"
 }
-Remove-Item -LiteralPath $Temp -Recurse -Force
+Write-Host "Compiler evidence retained: $Temp"
 Write-Host "PASS: Graphical Setup.exe built: $OutputExe"

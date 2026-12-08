@@ -19,10 +19,11 @@ set /p "JAVA="<"%~dp0java-path.txt"
 if not defined JAVA goto missing
 if not exist "%JAVA%" goto missing
 
-if /i "%~1"=="--check" goto check
-
-set "DIRECT=true"
+set "MODE=Local"
+if exist "%~dp0connection-mode.txt" set /p "MODE="<"%~dp0connection-mode.txt"
+set "DIRECT=false"
 if /i "%~1"=="passive" set "DIRECT=false"
+if /i "%~1"=="--check" goto check
 
 "%JAVA%" -Dxhsi.weather.direct=%DIRECT% -jar "%~dp0XHSI-XP12-Community.jar"
 set "RESULT=%ERRORLEVEL%"
@@ -31,6 +32,8 @@ exit /b %RESULT%
 
 :check
 echo PASS: Launcher configuration available.
+echo Connection mode: %MODE%
+echo Direct weather: %DIRECT%
 echo Java: "%JAVA%"
 echo Application: "%~dp0XHSI-XP12-Community.jar"
 exit /b 0

@@ -167,3 +167,20 @@ The new Windows setup front end, build script and application manifest were adde
 
 
 December 6, 2026: corrected the Java application release string and graphical setup version labels; regenerated the Java application, setup executable and installer integrity pins. All original attribution, resource licenses and native plugin functionality are preserved.
+
+
+## Beta 3 RC2 (2026-12-07)
+Role-based graphical setup, revised application installer and launcher, and preservation-oriented rollback handling. RC2 corrects the Java 8 x64 JRE download link, adds interactive re-detection, and checks version and architecture before installation. The Java application release string is updated; simulator protocol, native binary and application resources are unchanged. Original licenses and contributor attribution remain applicable.
+
+
+## Beta 3 RC3 (2026-12-08)
+Independent XHSI weather relay, original implementation under GPL-2.0-or-later. Includes weather plugin source and build procedure, configurable host modes, and passive local/remote launchers. Original telemetry plugin, packet format, graphics and third-party resource licenses are unchanged.
+
+
+## Setup UI1 (2026-12-08)
+Graphical setup usability corrections under GPL-2.0-or-later; the accepted application, native plugins and installer scripts are unchanged. Original notices remain applicable.
+
+
+## Public Beta 3 documentation (2026-12-08)
+
+Public README, release notes and user guide (Markdown and HTML) accompany the accepted RC3 UI1 binaries. The documentation is provided under GPL-2.0-or-later. Prior source, licenses, authorship and file-specific notices are retained. No third-party runtime or navigation/terrain dataset is bundled.

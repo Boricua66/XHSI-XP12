@@ -1,3 +1,5 @@
+/* 2026-12-08: Beta 3 RC3 release identification; no avionics changes. */
+/* 2026-12-07: Beta 3 RC2 release identification; no avionics changes. */
 /*
  * XHSI XP12 Community Edition
  * XP12 modernization project: Boricua66
@@ -92,7 +94,7 @@ import net.sourceforge.xhsi.util.XHSILogFormatter;
 public class XHSI implements ActionListener {
 
 
-    public static final String RELEASE = "XP12 Community Edition v1.0 Beta 2.1";
+    public static final String RELEASE = "XP12 Community Edition v1.0 Beta 3 RC3";
     public static final int EXPECTED_PLUGIN = 20012;
 
 

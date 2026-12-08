@@ -1,3 +1,4 @@
+# 2026-12-07: preserve rollback and interrupted staging files; no native binary change.
 # Community beta packaging, 2026-12-06: updated binary hashes.
 # XHSI XP12 Community Edition
 # XP12 modernization project: Boricua66
@@ -84,7 +85,7 @@ if ($Action -eq "Rollback") {
         }
         finally {
             if (Test-Path -LiteralPath $Temporary) {
-                Remove-Item -LiteralPath $Temporary -Force
+                [IO.File]::Move($Temporary, (Join-Path $Transaction (Split-Path $Temporary -Leaf)))
             }
         }
 
@@ -94,7 +95,7 @@ if ($Action -eq "Rollback") {
         }
     }
     else {
-        Remove-Item -LiteralPath $Target -Force
+        [IO.File]::Move($Target, "$Transaction\rolled-back-new.xpl")
     }
 
     Set-Content -LiteralPath "$Transaction\rollback-complete.txt" `
@@ -170,7 +171,7 @@ try {
 }
 finally {
     if (Test-Path -LiteralPath $Temporary) {
-        Remove-Item -LiteralPath $Temporary -Force
+        [IO.File]::Move($Temporary, (Join-Path $Transaction (Split-Path $Temporary -Leaf)))
     }
 }
 
