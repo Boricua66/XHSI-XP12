@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Windows guide
+    url: https://github.com/Boricua66/XHSI-XP12/blob/v1.0-beta3-rc3-ui1/USER-GUIDE.md
+    about: Installation and troubleshooting for Windows Beta 3.
+  - name: Linux README
+    url: https://github.com/Boricua66/XHSI-XP12/blob/v1.0-r2-wx012a-linux/Linux/README.md
+    about: Installation, rollback and known limits for Linux R2 + WX-012A.

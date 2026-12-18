@@ -1,0 +1,85 @@
+name: Report an XHSI problem
+description: Get help with installation, instruments, weather or connectivity.
+title: "[Support] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reports are welcome in any language.
+
+        [Windows guide](https://github.com/Boricua66/XHSI-XP12/blob/v1.0-beta3-rc3-ui1/USER-GUIDE.md) · [Linux README](https://github.com/Boricua66/XHSI-XP12/blob/v1.0-r2-wx012a-linux/Linux/README.md)
+
+        **This report is public.** Remove names, IP addresses, personal paths and credentials. Keep security vulnerabilities and licensed data out of public reports.
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Tell us what you saw and where. No diagnosis or new tests needed.
+      placeholder: The instruments update on my second computer, but the weather display stays blank.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: release
+    attributes:
+      label: Which XHSI release did you install?
+      description: Use the download name. The Linux pre-release also displays Beta 3 RC3 in its title bar.
+      options:
+        - Windows - v1.0 Beta 3 RC3 UI1
+        - Linux - R2 + WX-012A
+        - Earlier Community Edition
+        - Original XHSI
+        - Development build
+        - Unknown
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      description: Give the OS and version for each computer if known.
+      placeholder: X-Plane on Debian 13, XHSI on Kubuntu 26.04
+    validations:
+      required: true
+
+  - type: dropdown
+    id: computers
+    attributes:
+      label: How many computers run your setup?
+      options:
+        - One computer
+        - Two computers
+        - Other or unsure
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Steps and expected result (optional)
+      description: What did you do and what did you expect? Include the X-Plane version and aircraft if known.
+    validations:
+      required: false
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or diagnostic details (optional)
+      description: |
+        Share only relevant, redacted excerpts or screenshots. Never attach full logs or configuration files.
+
+        - Setup or connection problems — setup, terminal or X-Plane Log.txt errors and Java version.
+        - Weather — mode.txt setting, WX selection and whether On without standby helped.
+        - Instruments or range — a screenshot showing XHSI and the cockpit together.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I checked my report and attachments for private information and removed it before posting.
+          required: true
