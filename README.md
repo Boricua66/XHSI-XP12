@@ -6,6 +6,8 @@ Free, open-source external cockpit displays for **X-Plane 12** on Windows x64. R
 
 **[Download Beta 3 (Windows x64)](https://github.com/Boricua66/XHSI-XP12/releases/tag/v1.0-beta3-rc3-ui1)** · **[Read the User Guide](USER-GUIDE.md)** · [Report an issue](https://github.com/Boricua66/XHSI-XP12/issues)
 
+**Linux x64:** [Installation instructions, source code, build procedures and licensing](Linux/) for the R2 + WX-012A release.
+
 > This is a public **beta prerelease**. It supersedes Beta 2.1 as the newer community candidate; previous releases remain available. The application reports Beta 3 RC3 and the graphical installer identifies Setup UI1. For flight simulation only.
 
 ### What's new in Beta 3
