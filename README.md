@@ -1,15 +1,27 @@
 # XHSI XP12 Community Edition
 
-## Version 1.0 Beta 3 — RC3 / Setup UI1
+XHSI puts cockpit instruments, navigation maps and weather radar in separate windows. It works with **X-Plane 12** on Windows x64 and Linux x64. This free, open-source edition is based on the original XHSI revision 457 and is independently maintained by Boricua66.
 
-Free, open-source external cockpit displays for **X-Plane 12** on Windows x64. Run XHSI on the simulator PC, another Windows computer on your home network, or both. Independently maintained by Boricua66, based on the original XHSI revision 457.
+| Platform | Download | Documentation |
+|---|---|---|
+| Windows x64 | [Download Beta 3](https://github.com/Boricua66/XHSI-XP12/releases/tag/v1.0-beta3-rc3-ui1) | [User Guide](USER-GUIDE.md) |
+| Linux x64 | [Download the Linux installer](https://github.com/Boricua66/XHSI-XP12/releases/tag/v1.0-r2-wx012a-linux-installer)<br>Upgrades an existing XHSI installation. | [Linux instructions](Linux/) |
 
-**[Download Beta 3 (Windows x64)](https://github.com/Boricua66/XHSI-XP12/releases/tag/v1.0-beta3-rc3-ui1)** · **[Read the User Guide](USER-GUIDE.md)** · [Report an issue](https://github.com/Boricua66/XHSI-XP12/issues)
+![XHSI navigation display on the left and the X-Plane 12 cockpit display on the right, both showing weather radar](XHSI-instruments.png)
 
-**Linux x64:** [Installation instructions, source code, build procedures and licensing](Linux/) for the R2 + WX-012A release.
-<br>**[Download the Linux x64 installer (Rev08)](https://github.com/Boricua66/XHSI-XP12/releases/tag/v1.0-r2-wx012a-linux-installer)**
+[Report an issue](https://github.com/Boricua66/XHSI-XP12/issues)
 
-> This is a public **beta prerelease**. It supersedes Beta 2.1 as the newer community candidate; previous releases remain available. The application reports Beta 3 RC3 and the graphical installer identifies Setup UI1. For flight simulation only.
+## Linux x64
+
+Use the installer to upgrade an existing XHSI installation on one or two computers.  
+If the simulator and displays run on separate computers, run the installer on each and skip the other computer's role.  
+See the [Linux instructions](Linux/) for installation, source code, build procedures and licensing.
+
+## Windows x64
+
+Run XHSI on the simulator PC, another Windows computer on your home network, or both.
+
+> Windows version 1.0 Beta 3 is a public **beta prerelease**. It supersedes Beta 2.1 as the newer community candidate; previous releases remain available. The Windows graphical installer identifies itself as Setup UI1.
 
 ### What's new in Beta 3
 
@@ -54,7 +66,11 @@ Setup is unsigned and normally runs without elevation. Verify the ZIP's origin a
 
 Use Host Setup with X-Plane closed to change the mode. Weather distribution uses enabled IPv4 unicast destinations, not multicast. Only one program should request RADR at a time. Other products may take the feed; there is no continuous reclaim loop. Keep the network private; do not expose the UDP ports to the internet.
 
-### Validation and known limitations
+## Validation and known limitations
+
+The application title bar shows Beta 3 RC3 on both platforms.
+
+### Windows x64 testing
 
 Beta 3 passed 10 isolated installer scenarios (all roles, weather settings, consent and rollback). Live acceptance on configured Windows systems verified all three host modes, remote-only and simultaneous local/remote weather, recovery, and plugin unload. The UI1 graphical changes passed an isolated desktop GUI test; application, native plugins, launchers and backend installers are unchanged from the accepted RC3 functional build. Earlier engineering builds passed 115 automated radar/CDU regression checks. Live aircraft validation primarily used the stock Boeing 737-800 in X-Plane 12.4.4.
 
@@ -63,10 +79,21 @@ Beta 3 passed 10 isolated installer scenarios (all roles, weather settings, cons
 - Radar depiction is approximate; third-party CDU compatibility is not fully established. Copilot EXEC requires further testing; general stock FMC MSG annunciation is unsupported.
 - Earlier engineering tests reported intermittent telemetry interruptions and native shutdown warnings. The final tested weather plugin unloaded normally.
 
-### Source, licenses and support
+### Linux x64 testing
+
+The application and plugins have been flight-tested on Ubuntu. The installer has undergone isolated Linux validation covering installation, restoration, folder discovery, weather configuration, shortcut management and separate installation roles.
+
+- Weather radar may require selecting **WX > On without standby**.
+- Weather return brightness and density may differ from the simulator display.
+- Some autoland flight mode annunciations may be absent from the XHSI PFD.
+- An independent source rebuild has not been performed.
+
+## Windows source and licenses
 
 Corresponding source and build procedures are included in the distribution's `Source` folder and in this tagged repository. See the tagged repository’s [BUILD.md](https://github.com/Boricua66/XHSI-XP12/blob/v1.0-beta3-rc3-ui1/BUILD.md), [LICENSE](https://github.com/Boricua66/XHSI-XP12/blob/v1.0-beta3-rc3-ui1/LICENSE), [NOTICES.md](https://github.com/Boricua66/XHSI-XP12/blob/v1.0-beta3-rc3-ui1/NOTICES.md) and `LICENSES` for source-building and licensing information. In the ZIP, see `Source/BUILD.md` and `Licenses/`. The accepted native telemetry binary is unchanged. The original [XHSI project](https://sourceforge.net/projects/xhsi/) and contributor attribution are preserved. No third-party endorsement is claimed.
 
-For help, see the User Guide's troubleshooting section or [open an issue](https://github.com/Boricua66/XHSI-XP12/issues) with a reproducible description and relevant redacted logs.
+## Support
+
+For help, see the User Guide's troubleshooting section (Windows) or the Linux instructions (Linux), or [open an issue](https://github.com/Boricua66/XHSI-XP12/issues) with a reproducible description and relevant redacted logs.
 
 **For flight simulation only. Not for real-world navigation.**
