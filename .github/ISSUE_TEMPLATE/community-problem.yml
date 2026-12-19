@@ -7,7 +7,7 @@ body:
       value: |
         Reports are welcome in any language.
 
-        [Windows guide](https://github.com/Boricua66/XHSI-XP12/blob/v1.0-beta3-rc3-ui1/USER-GUIDE.md) · [Linux README](https://github.com/Boricua66/XHSI-XP12/blob/v1.0-r2-wx012a-linux/Linux/README.md)
+        [Windows guide](https://github.com/Boricua66/XHSI-XP12/blob/v1.0-beta3-rc3-ui1/USER-GUIDE.md) · [Linux README](https://github.com/Boricua66/XHSI-XP12/blob/v1.0-r2-wx012a-linux-installer/Linux/README.md)
 
         **This report is public.** Remove names, IP addresses, personal paths and credentials. Keep security vulnerabilities and licensed data out of public reports.
 
@@ -27,7 +27,8 @@ body:
       description: Use the download name. The Linux pre-release also displays Beta 3 RC3 in its title bar.
       options:
         - Windows - v1.0 Beta 3 RC3 UI1
-        - Linux - R2 + WX-012A
+        - Linux - R2 + WX-012A (Rev08 installer)
+        - Linux - R2 + WX-012A (original pre-release)
         - Earlier Community Edition
         - Original XHSI
         - Development build
