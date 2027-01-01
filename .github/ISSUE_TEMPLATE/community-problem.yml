@@ -11,6 +11,14 @@ body:
 
         **This report is public.** Remove names, IP addresses, personal paths and credentials. Keep security vulnerabilities and licensed data out of public reports.
 
+  - type: input
+    id: zip_filename
+    attributes:
+      label: Downloaded ZIP filename
+      description: Include the full name so we can identify the platform and installer or upgrade. Enter unknown if unavailable.
+    validations:
+      required: true
+
   - type: textarea
     id: actual
     attributes:
