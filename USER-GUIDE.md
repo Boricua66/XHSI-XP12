@@ -1,5 +1,8 @@
 # XHSI XP12 Community Edition — User Guide
 
+> **[Beta 4 public beta upgrades • Windows x64 R4 and Linux x64 Rev09](https://github.com/Boricua66/XHSI-XP12/releases/tag/v1.0-beta4-windows-r4-linux-rev09)**
+> Windows requires RC3 Local or R3 Preview Local and Java 21 x64. Linux requires an existing working installation and graphical Java. Tested on Ubuntu 24.04 LTS. Use the matching platform ZIP and its enclosed README for installation and rollback. The older instructions below apply to earlier releases.
+
 **Version 1.0 Beta 3 (RC3, Setup UI1) · Windows x64**  
 For home flight simulation with X-Plane 12. Updated December 8, 2026.
 
