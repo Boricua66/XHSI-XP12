@@ -7,7 +7,7 @@ XHSI provides separate cockpit instrument displays for X-Plane. Run the displays
 
 **No coding, PowerShell commands or developer tools are needed to install or use XHSI.**
 
-[Download the release](https://github.com/Boricua66/XHSI-XP12/releases/tag/v1.0-beta3-rc3-ui1) · [Report a problem](https://github.com/Boricua66/XHSI-XP12/issues)
+[Download the release](https://github.com/Boricua66/XHSI-XP12/releases/tag/v1.0-beta3-rc3-ui1) · [Report an XHSI problem](https://github.com/Boricua66/XHSI-XP12/issues/new?template=community-problem.yml)
 
 ## Contents
 
@@ -243,7 +243,7 @@ GLOBE is required for a Local Setup in this release and optional for a Remote Se
 
 ## 12. Support and beta limitations
 
-[Open a GitHub issue](https://github.com/Boricua66/XHSI-XP12/issues) with the release version, X-Plane version, Windows version, aircraft, installation role, weather mode if applicable, expected result, actual result, steps to reproduce, and relevant redacted logs. Do not include passwords, tokens, private network details or commercial data.
+[Report an XHSI problem](https://github.com/Boricua66/XHSI-XP12/issues/new?template=community-problem.yml) with the release version, X-Plane version, Windows version, aircraft, installation role, weather mode if applicable, expected result, actual result, steps to reproduce, and relevant redacted log excerpts. Do not include passwords, tokens, private network details or commercial data.
 
 Beta 3 RC3 UI1 passed 10 isolated installer scenarios; the three installation roles and three weather modes were validated across the configured Windows test systems. Remote-only and simultaneous local/remote weather, manual recovery and normal plugin unload passed. The corrected graphical installer was accepted in an isolated test on the desktop display. Earlier manual acquisition and log-check attempts failed before successful retesting; the initial cause was not established. Completely fresh simulator/Java environments, every DPI/resolution and third-party coexistence have not been exhaustively validated. Earlier tests reported intermittent telemetry interruptions and native shutdown warnings. Radar depiction is approximate; some third-party CDU behavior and copilot EXEC activation remain unverified, and general stock FMC MSG annunciation remains unsupported.
 
