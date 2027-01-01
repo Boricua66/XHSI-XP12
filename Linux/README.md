@@ -36,15 +36,24 @@ bash install.sh
 - **One computer** — choose **1**. Select the existing X-Plane root and a new XHSI folder.
 - **Two computers** — choose **2** on the simulator machine first. Wait for **PASS**. Compare both plugin hashes there with the README. Then run the same full installer on the display machine, choose **3** and type `REMOTE` when prompted. For navigation data, select the local X-Plane folder or a local copy of its data on the display computer. Pressing Enter to skip leaves maps without navigation data. Two physical computers have not been tested together.
 
-Enter paths without quotes. GLOBE is optional. Without its terrain tiles the terrain display is unavailable. [Add terrain later](#add-globe-terrain-after-installation). Check the proposed changes, type `y` and wait for **PASS**. Continue to step 4.
+Enter paths without quotes. GLOBE is optional. Without its terrain tiles the terrain display is unavailable. [Add terrain later](#add-globe-terrain-after-installation). Check the proposed changes, type `y` and wait for **PASS**. Continue to [step 4](#4-start-and-check) to choose the display mode.
 
 ## 3B. Upgrade
 
 The upgrade backs up the existing weather plugin, if present, and writes the Rev08 weather plugin again. Its display behavior is unchanged. Keep the extracted folder for recovery.
 
-On one computer choose both existing folders. On two computers upgrade the simulator first, skipping the display folder. After **PASS**, verify the plugins there. On the display computer skip the X-Plane folder and confirm `REMOTE` if prompted. Finish both sides before starting either application. Keep the backups.
+On one computer choose both existing folders. On two computers upgrade the simulator first, skipping the display folder. After **PASS**, verify the plugins there. On the display computer skip the X-Plane folder and confirm `REMOTE` if prompted. Finish both sides before starting either application. Keep the backups. Check the saved display mode in [step 4](#4-start-and-check).
 
 ## 4. Start and check
+
+**A second computer does not require Instructor mode.** `REMOTE` tells the installer that X-Plane runs on another computer. It does not select the display mode.
+
+When you open XHSI on the display computer, go to **XHSI → Preferences → System → Menu settings control the displays for ...**
+
+- Choose **Pilot (standard X-Plane settings)** to follow the captain’s controls and use the stock 737-800 captain’s range and flight mode features.
+- Choose **Instructor (independent settings)** if you want to change the XHSI map range independently of the cockpit.
+
+If you change the setting, click **OK** and restart XHSI.
 
 Load an aircraft in X-Plane. On a trusted home network with two computers, open **Plugins → XHSI → Settings** and add the display computer’s IPv4 address as a destination on UDP 49020. Save. Weather uses UDP 48003. Choose **Plugins → XHSI Weather → Request / Resend RADR**. If the display computer has an active firewall, allow those two UDP ports only from the simulator’s local IPv4 address. See the full installer README under Two computers. Keep these ports private. With X-Plane closed, you can set `Resources/plugins/xhsi-weather/mode.txt` on the simulator to `Automatic`, `Manual` or `Disabled`.
 
