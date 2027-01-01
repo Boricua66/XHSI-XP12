@@ -52,7 +52,16 @@ Use a fresh Windows PowerShell window and close it afterward. Open the extracted
 
 ## 4. Start and check
 
-Load an aircraft in X-Plane. Start XHSI with the shortcut or `Launch-XHSI.cmd`. Check that the displayed heading selection follows the cockpit. The title may still show Beta 3 RC3. Check the README hashes or, after an upgrade, `Beta4-Installed.txt`.
+Load an aircraft in X-Plane. Start XHSI with the shortcut or `Launch-XHSI.cmd`.
+
+In **XHSI → Preferences → System**, find **Menu settings control the displays for ...**. Check this setting after an upgrade, too.
+
+- Choose **Pilot (standard X-Plane settings)** for the stock 737-800 captain’s display.
+- Choose **Instructor (independent settings)** if you want to control the XHSI map range independently of the cockpit.
+
+If you change the setting, click **OK** and restart XHSI.
+
+Check that the displayed heading selection follows the cockpit. The title may still show Beta 3 RC3. Check the README hashes or, after an upgrade, `Beta4-Installed.txt`.
 
 ## If something goes wrong
 
@@ -78,6 +87,6 @@ From the installed XHSI folder with XHSI closed, choose one command. Use a new f
 & (Get-Content .\java-path.txt -TotalCount 1) -jar .\XHSI-XP12-Community.jar --replay flight.rec
 ~~~
 
-[Report a problem](https://github.com/Boricua66/XHSI-XP12/issues/new?template=community-problem.yml) with the ZIP filename, OS, X-Plane version, aircraft and what you saw. For two computers, include which one runs each part. Remove personal details from logs and screenshots. Reporting on GitHub requires an account. Prefer the [forum thread](https://forums.x-plane.org/forums/topic/355072-xhsi-xp12-community-edition-beta-4-windows-x64-r4-and-linux-x64-rev09-full-installers-and-upgrades/)? Reply there with the same details.
+[Report a problem](https://github.com/Boricua66/XHSI-XP12/issues/new?template=community-problem.yml) with the ZIP filename, OS, X-Plane version, aircraft and what you saw. Remove personal details from logs and screenshots. Reporting on GitHub requires an account. Prefer the [forum thread](https://forums.x-plane.org/forums/topic/355072-xhsi-xp12-community-edition-beta-4-windows-x64-r4-and-linux-x64-rev09-full-installers-and-upgrades/)? Reply there with the same details.
 
 [Beta 4 limits](https://github.com/Boricua66/XHSI-XP12/releases/tag/v1.0-beta4-windows-r4-linux-rev09) · [Previous releases](https://github.com/Boricua66/XHSI-XP12/releases)
