@@ -29,7 +29,9 @@ Compare the entire hash to the first value in the matching checksum file. Letter
 
 ## 3A. New installation
 
-**Windows Setup is unsigned.** If Windows warns or blocks setup, stop and ask for help. This guidance supersedes “Run anyway” in the full installer README.
+**Windows Setup is unsigned.** If SmartScreen says the app is unrecognized, check that you downloaded the ZIP from our official GitHub release and that its SHA-256 checksum matches. If both checks pass and you trust the source, you can choose **More info → Run anyway** if Windows offers it. If you’re unsure, cancel.
+
+If the checksum differs or antivirus identifies a specific threat, stop. Please report the ZIP filename and exact alert through GitHub or the forum. If your organization blocks installation, contact your IT administrator.
 
 1. Open **Setup.exe** only after verifying the ZIP.
 2. Select the existing X-Plane 12 folder containing `Resources`. Choose a new, unused XHSI folder. Setup installs XHSI and its plugins. It does not install X-Plane.
