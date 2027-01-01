@@ -470,7 +470,7 @@ Include a short description of the problem, operating system, aircraft and insta
 
 Do not publish private information or complete configuration files.
 
-[Report an XHSI problem](https://github.com/Boricua66/XHSI-XP12/issues/new/choose)
+[Report an XHSI problem](https://github.com/Boricua66/XHSI-XP12/issues/new?template=community-problem.yml)
 
 ## Source and licensing
 
