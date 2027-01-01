@@ -2,7 +2,9 @@
 
 Display X-Plane 12 flight instruments, navigation maps and weather radar in separate windows.
 
-**Windows Setup is unsigned.** If Windows warns or blocks setup, stop and ask for help. This guidance supersedes “Run anyway” in the full installer README.
+**Windows Setup is unsigned.** If SmartScreen says the app is unrecognized, check that you downloaded the ZIP from our official GitHub release and that its SHA-256 checksum matches. If both checks pass and you trust the source, you can choose **More info → Run anyway** if Windows offers it. If you’re unsure, cancel.
+
+If the checksum differs or antivirus identifies a specific threat, stop. Please report the ZIP filename and exact alert through GitHub or the forum. If your organization blocks installation, contact your IT administrator.
 
 ## Which download do I need?
 
