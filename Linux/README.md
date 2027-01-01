@@ -1,4 +1,7 @@
 # XHSI XP12 Community Edition. Linux x64
+
+> **[Beta 4 public beta upgrades • Windows x64 R4 and Linux x64 Rev09](https://github.com/Boricua66/XHSI-XP12/releases/tag/v1.0-beta4-windows-r4-linux-rev09)**
+> Windows requires RC3 Local or R3 Preview Local and Java 21 x64. Linux requires an existing working installation and graphical Java. Tested on Ubuntu 24.04 LTS. Use the matching platform ZIP and its enclosed README for installation and rollback. The older instructions below apply to earlier releases.
 **[Download the Linux x64 installer ZIP (Rev08)](https://github.com/Boricua66/XHSI-XP12/releases/download/v1.0-r2-wx012a-linux-installer/XHSI-XP12-Community-R2-WX012A-Linux-x64-Upgrade-Rev08.zip)**
 
 ## Linux upgrade
