@@ -1,4 +1,38 @@
-# XHSI XP12 Community Edition — Beta 3 (RC3 / Setup UI1)
+# Beta 4 public beta — Windows x64 R4 and Linux x64 Rev09
+
+[Downloads and checksums](https://github.com/Boricua66/XHSI-XP12/releases/tag/v1.0-beta4-windows-r4-linux-rev09) · [Windows guide](USER-GUIDE.md) · [Linux guide](Linux/README.md)
+
+**Already running Windows R4 or Linux Rev09? You’re up to date.** The full installers give new users the same Beta 4 application in one installation. No earlier XHSI download is needed.
+
+- **Windows x64 R4** requires X-Plane 12 and XHSI on the same PC and 64-bit Java 21. Upgrade only from an unmodified Beta 3 RC3 Local or Beta 4 R3 Preview Local installation.
+- **Linux x64 Rev09** supports one computer or a separate display computer. Use desktop Java 21 on the display machine. Tested on Ubuntu 24.04 LTS. The upgrade requires a working XHSI installation.
+
+If your existing installation doesn’t qualify, keep it in place and [ask for help](https://github.com/Boricua66/XHSI-XP12/issues/new?template=community-problem.yml). Don’t use the full installer to overwrite it.
+
+**Windows Setup is unsigned.** If Windows warns or blocks setup, stop and ask for help. This guidance supersedes “Run anyway” in the full installer README.
+
+For the matching source, use the `Source` folder in your platform ZIP. GitHub’s automatic source archives contain older code.
+
+## Beta 4 changes and limitations
+
+The captain’s primary flight display and navigation display changes focus on the stock Laminar 737-800 in Pilot mode. They include flight mode labels, glideslope guidance when only the vertical signal is available, and range selection from the XHSI menu. Windows gains stippled radar returns and raw-packet replay. Linux retains the Rev08 weather display. Other aircraft can behave differently.
+
+Range selection passed offline and at 40 and 80 NM in a parked Ubuntu check. The Windows parked check used an earlier build. The glideslope-only correction was verified by replay. The final packages have no live flight verification.
+
+- The window title can still say **Beta 3 RC3**. Keep your ZIP name and check the file hashes in its README to identify the build.
+- After a loss of data, mode labels sometimes stayed visible for about two seconds in Ubuntu testing, missing our one-second target. This is not a guaranteed maximum. White ALT HOLD can obscure an armed G/S or V/S label. An extra glideslope diamond may appear on the ground.
+- A separate display computer cannot verify a remote plugin. Check it on the simulator computer. Windows replay startup and radar start/stop haven’t been verified end to end. Use trusted recordings, give each a unique name and close the XHSI window to finish recording. Avoid File > Quit.
+- These packages have not been checked live in X-Plane or across two physical computers. A glideslope diamond at the limit of the scale can appear hollow instead of filled. Let only one program request X-Plane weather radar. Read the included limitations before use.
+
+For flight simulation only.
+
+[Report a problem](https://github.com/Boricua66/XHSI-XP12/issues/new?template=community-problem.yml) with the ZIP filename, OS, X-Plane version, aircraft and what you saw. For two computers, include which one runs each part. Remove personal details from logs and screenshots. Reporting on GitHub requires an account. Prefer the [forum thread](https://forums.x-plane.org/forums/topic/355072-xhsi-xp12-community-edition-beta-4-windows-x64-r4-and-linux-x64-rev09-full-installers-and-upgrades/)? Reply there with the same details.
+
+---
+
+## Historical notes only — use Beta 4 above for installation
+
+### XHSI XP12 Community Edition — Beta 3 (RC3 / Setup UI1)
 
 **Public Windows x64 beta prerelease** · December 8, 2026
 
