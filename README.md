@@ -9,7 +9,7 @@ XHSI puts cockpit instruments, navigation maps and weather radar in separate win
 
 ![XHSI navigation display on the left and the X-Plane 12 cockpit display on the right, both showing weather radar](XHSI-instruments.png)
 
-[Report an issue](https://github.com/Boricua66/XHSI-XP12/issues)
+[Report an XHSI problem](https://github.com/Boricua66/XHSI-XP12/issues/new?template=community-problem.yml)
 
 ## Linux x64
 
@@ -94,6 +94,6 @@ Corresponding source and build procedures are included in the distribution's `So
 
 ## Support
 
-For help, see the User Guide's troubleshooting section (Windows) or the Linux instructions (Linux), or [open an issue](https://github.com/Boricua66/XHSI-XP12/issues) with a reproducible description and relevant redacted logs.
+For help, see the User Guide's troubleshooting section (Windows) or the Linux instructions (Linux), or [report an XHSI problem](https://github.com/Boricua66/XHSI-XP12/issues/new?template=community-problem.yml) with a reproducible description and relevant redacted log excerpts.
 
 **For flight simulation only. Not for real-world navigation.**
