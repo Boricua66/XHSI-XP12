@@ -7,7 +7,7 @@ body:
       value: |
         Reports are welcome in any language.
 
-        [Windows guide](https://github.com/Boricua66/XHSI-XP12/blob/v1.0-beta3-rc3-ui1/USER-GUIDE.md) · [Linux README](https://github.com/Boricua66/XHSI-XP12/blob/v1.0-r2-wx012a-linux-installer/Linux/README.md)
+        [Windows guide](https://github.com/Boricua66/XHSI-XP12/blob/main/USER-GUIDE.md) · [Linux README](https://github.com/Boricua66/XHSI-XP12/blob/main/Linux/README.md)
 
         **This report is public.** Remove names, IP addresses, personal paths and credentials. Keep security vulnerabilities and licensed data out of public reports.
 
@@ -24,8 +24,9 @@ body:
     id: release
     attributes:
       label: Which XHSI release did you install?
-      description: Use the download name. The Linux pre-release also displays Beta 3 RC3 in its title bar.
+      description: Use the download name. The title bar may still show Beta 3 RC3 after an upgrade.
       options:
+        - Windows - Beta 4 R3 Preview (Local)
         - Windows - v1.0 Beta 3 RC3 UI1
         - Linux - R2 + WX-012A (Rev08 installer)
         - Linux - R2 + WX-012A (original pre-release)
@@ -35,6 +36,45 @@ body:
         - Unknown
     validations:
       required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part is affected?
+      options:
+        - Installation or upgrade
+        - Connection or plugin
+        - Primary flight display (PFD) or flight modes
+        - Navigation display (ND) or range
+        - Control display unit (CDU)
+        - Weather radar
+        - Recording or replay
+        - Other or unsure
+    validations:
+      required: true
+
+  - type: input
+    id: xplane
+    attributes:
+      label: X-Plane version
+      description: Enter the version, Unknown or Not applicable.
+    validations:
+      required: true
+
+  - type: input
+    id: aircraft
+    attributes:
+      label: Aircraft
+      description: Include the developer and model if known, or enter Unknown or Not applicable.
+      placeholder: Laminar Research 737-800
+    validations:
+      required: true
+
+  - type: input
+    id: plugin
+    attributes:
+      label: XHSI plugin version (optional)
+      description: Especially helpful for two-computer setups. Use the version on the computer running X-Plane.
 
   - type: input
     id: os
@@ -60,7 +100,7 @@ body:
     id: context
     attributes:
       label: Steps and expected result (optional)
-      description: What did you do and what did you expect? Include the X-Plane version and aircraft if known.
+      description: What did you do and what did you expect?
     validations:
       required: false
 
