@@ -36,7 +36,7 @@ bash install.sh
 - **One computer** — choose **1**. Select the existing X-Plane root and a new XHSI folder.
 - **Two computers** — choose **2** on the simulator machine first. Wait for **PASS**. Compare both plugin hashes there with the README. Then run the same full installer on the display machine, choose **3** and type `REMOTE` when prompted. For navigation data, select the local X-Plane folder or a local copy of its data on the display computer. Pressing Enter to skip leaves maps without navigation data. Two physical computers have not been tested together.
 
-Enter paths without quotes. GLOBE is optional. Without its terrain tiles the terrain display is unavailable. Check the proposed changes, type `y` and wait for **PASS**. Continue to step 4.
+Enter paths without quotes. GLOBE is optional. Without its terrain tiles the terrain display is unavailable. [Add terrain later](#add-globe-terrain-after-installation). Check the proposed changes, type `y` and wait for **PASS**. Continue to step 4.
 
 ## 3B. Upgrade
 
@@ -53,6 +53,17 @@ Use **XHSI XP12 Community** in the applications menu if installed, or the launch
 ## Removal and recovery
 
 Close both programs. From the matching extracted folder use `bash install.sh --remove` for a full installation or `bash install.sh --restore` for the last scripted upgrade. Restore only returns to the most recent backup. On two computers follow the matching README on each machine. Undo any destination and firewall rules you added for XHSI when removing it.
+
+## Add GLOBE terrain after installation
+
+You can add terrain without reinstalling XHSI. On a two-computer setup, do this on the display computer.
+
+1. Download all 16 tiles from [NOAA GLOBE](https://www.ngdc.noaa.gov/mgg/topo/globeget.html) and extract them into one permanent folder, for example `~/XHSI-Data/GLOBE`. Open that folder and check that you see files named `a10g` through `p10g` directly inside it. Keep the filenames lowercase. If you still see compressed files or separate tile folders, finish extracting the files first.
+2. In the XHSI control window, open **XHSI → Preferences ... → System**. The folder setting is on **System**, even though there is also an **EGPWS** tab.
+3. Click **Browse** beside **EGPWS database directory**, select the folder containing the 16 files and click **OK** in Preferences.
+4. Restart XHSI and reopen **System** to confirm the folder was saved. To show terrain on the navigation display, select **ND → Symbols → TERRAIN**.
+
+If terrain is missing, check the saved folder and filenames first. If you move the tiles later, repeat steps 2–4.
 
 ## Optional recording and playback
 
