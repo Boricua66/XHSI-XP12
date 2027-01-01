@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Reports are welcome in any language.
+        Reports are welcome in any language. [Beta 4 R4 and Rev09 instructions](https://github.com/Boricua66/XHSI-XP12/releases/tag/v1.0-beta4-windows-r4-linux-rev09)
 
         [Windows guide](https://github.com/Boricua66/XHSI-XP12/blob/main/USER-GUIDE.md) · [Linux README](https://github.com/Boricua66/XHSI-XP12/blob/main/Linux/README.md)
 
@@ -26,6 +26,8 @@ body:
       label: Which XHSI release did you install?
       description: Use the download name. The title bar may still show Beta 3 RC3 after an upgrade.
       options:
+        - Windows x64 - Beta 4 R4 (Local)
+        - Linux x64 - Beta 4 Rev09
         - Windows - Beta 4 R3 Preview (Local)
         - Windows - v1.0 Beta 3 RC3 UI1
         - Linux - R2 + WX-012A (Rev08 installer)
