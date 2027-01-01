@@ -16,25 +16,35 @@ For another version, modified files or separate PCs, stop and [ask for help](htt
 Save the ZIP and its matching `.zip.sha256` in the same folder. Open PowerShell there and run the line for your ZIP.
 
 ~~~powershell
-Get-FileHash -Algorithm SHA256 '.\XHSI-XP12-Community-Windows-x64-Full-Installer-R4.zip'
+(Get-FileHash -Algorithm SHA256 '.\XHSI-XP12-Community-Windows-x64-Full-Installer-R4.zip').Hash
 ~~~
 
 For the upgrade use this instead.
 
 ~~~powershell
-Get-FileHash -Algorithm SHA256 '.\XHSI-XP12-Community-Windows-x64-Unified-Upgrade-R4.zip'
+(Get-FileHash -Algorithm SHA256 '.\XHSI-XP12-Community-Windows-x64-Unified-Upgrade-R4.zip').Hash
 ~~~
 
-Compare the entire hash to the first value in the matching checksum file. If it differs, stop. Close X-Plane and XHSI. Right-click the ZIP, choose **Extract All** and open the extracted folder.
+Compare the entire hash to the first value in the matching checksum file. Letter case does not matter. If it differs, stop. Close X-Plane and XHSI. Right-click the ZIP, choose **Extract All** and open the extracted folder.
 
 ## 3A. New installation
 
-1. Open **Setup.exe**. The installer is unsigned. If you cannot verify the download or your computer blocks it, stop and ask for help.
+**Windows Setup is unsigned.** If Windows warns or blocks setup, stop and ask for help. This guidance supersedes “Run anyway” in the full installer README.
+
+1. Open **Setup.exe** only after verifying the ZIP.
 2. Select the existing X-Plane 12 folder containing `Resources`. Choose a new, unused XHSI folder. Setup installs XHSI and its plugins. It does not install X-Plane.
 3. Confirm Java 21 x64. If you just installed Java, click **Detect Again**. Leave GLOBE blank unless you have the complete extracted terrain tiles. Without those tiles, terrain display is unavailable.
 4. Review the weather and shortcut choices. Click **Install XHSI**, wait for **Installation successful**, then **Finish**. Skip to step 4.
 
 ## 3B. Upgrade
+
+Keep the extracted upgrade folder and the separate backup folder. You need both for rollback. Close other Java applications first. To locate Java 21 in a default Temurin installation, run this in PowerShell.
+
+~~~powershell
+(Get-ChildItem 'C:\Program Files\Eclipse Adoptium\*21*\bin\java.exe').FullName
+~~~
+
+If there’s no result, locate the installed Java 21 x64 folder and use its `bin\java.exe`, or install Java from the link above.
 
 Use a fresh Windows PowerShell window and close it afterward. Open the extracted README at **Upgrade**. Run its PowerShell instructions from the extracted folder. Replace the sample paths with your X-Plane folder, the existing XHSI folder containing `Launch-XHSI.cmd`, and your Java 21 `java.exe`. Use `Upgrade-Beta4.ps1` with the Install action. Keep the rollback folder it reports. The upgrade preserves preferences and the existing weather plugin.
 
@@ -44,8 +54,17 @@ Load an aircraft in X-Plane. Start XHSI with the shortcut or `Launch-XHSI.cmd`. 
 
 ## If something goes wrong
 
-Close both applications. For a full installation, use `Remove-XHSI.cmd` in the XHSI folder, or the extracted download if setup was interrupted. For an upgrade, use **Rollback** in the upgrade README with the saved backup folder. Never interchange those procedures.
+Close both applications. For a full installation, use `Remove-XHSI.cmd` in the XHSI folder, or the extracted download if setup was interrupted. For an upgrade, use **Rollback** in the upgrade README from the extracted upgrade folder with the saved backup path shown in `Beta4-Installed.txt`. After an interruption, follow `HOW-TO-ROLLBACK.txt` in the backup. Rollback discards subsequent settings changes. Never interchange those procedures.
 
-[Report a problem](https://github.com/Boricua66/XHSI-XP12/issues/new?template=community-problem.yml) with the ZIP filename, OS, X-Plane version, aircraft and what you saw. For two computers, include which one runs each part. Remove personal details from logs and screenshots.
+## Optional recording and playback
+
+From the installed XHSI folder with XHSI closed, choose one command. Use a new filename to avoid overwriting a recording. Close the instrument window to finish recording. Avoid File → Quit. Replay loops until closed. Only replay trusted files. Windows replay startup remains unverified.
+
+~~~powershell
+& (Get-Content .\java-path.txt -TotalCount 1) -jar .\XHSI-XP12-Community.jar --record flight.rec
+& (Get-Content .\java-path.txt -TotalCount 1) -jar .\XHSI-XP12-Community.jar --replay flight.rec
+~~~
+
+[Report a problem](https://github.com/Boricua66/XHSI-XP12/issues/new?template=community-problem.yml) with the ZIP filename, OS, X-Plane version, aircraft and what you saw. For two computers, include which one runs each part. Remove personal details from logs and screenshots. Reporting on GitHub requires an account. Prefer the [forum thread](https://forums.x-plane.org/forums/topic/355072-xhsi-xp12-community-edition-beta-4-windows-x64-r4-and-linux-x64-rev09-full-installers-and-upgrades/)? Reply there with the same details.
 
 [Beta 4 limits](https://github.com/Boricua66/XHSI-XP12/releases/tag/v1.0-beta4-windows-r4-linux-rev09) · [Previous releases](https://github.com/Boricua66/XHSI-XP12/releases)
