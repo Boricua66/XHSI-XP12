@@ -1,6 +1,6 @@
 # Linux x64 Rev09 | XHSI for X-Plane 12
 
-Tested on Ubuntu 24.04 LTS with Java 21. Other x86-64 distributions may work. Install X-Plane 12 on the simulator computer and a graphical Java runtime on the display computer. On Ubuntu, use `openjdk-21-jre`. The headless package alone cannot display instruments.
+Tested on Ubuntu 24.04 LTS with Java 21. Use desktop Java 21. Java 8 compatibility mentioned in the upgrade README is unverified. Other x86-64 distributions may work. Install X-Plane 12 on the simulator computer and a graphical Java runtime on the display computer. On Ubuntu, use `openjdk-21-jre`. The headless package alone cannot display instruments.
 
 ## 1. Choose one download
 
@@ -34,24 +34,35 @@ bash install.sh
 ## 3A. New installation
 
 - **One computer** — choose **1**. Select the existing X-Plane root and a new XHSI folder.
-- **Two computers** — choose **2** on the simulator machine first. Wait for **PASS**. Compare both plugin hashes there with the README. Then run the same full installer on the display machine, choose **3** and type `REMOTE` when prompted.
+- **Two computers** — choose **2** on the simulator machine first. Wait for **PASS**. Compare both plugin hashes there with the README. Then run the same full installer on the display machine, choose **3** and type `REMOTE` when prompted. For navigation data, select the local X-Plane folder or a local copy of its data on the display computer. Pressing Enter to skip leaves maps without navigation data. Two physical computers have not been tested together.
 
 Enter paths without quotes. GLOBE is optional. Without its terrain tiles the terrain display is unavailable. Check the proposed changes, type `y` and wait for **PASS**. Continue to step 4.
 
 ## 3B. Upgrade
 
+The upgrade backs up the existing weather plugin, if present, and writes the Rev08 weather plugin again. Its display behavior is unchanged. Keep the extracted folder for recovery.
+
 On one computer choose both existing folders. On two computers upgrade the simulator first, skipping the display folder. After **PASS**, verify the plugins there. On the display computer skip the X-Plane folder and confirm `REMOTE` if prompted. Finish both sides before starting either application. Keep the backups.
 
 ## 4. Start and check
 
-Load an aircraft in X-Plane. On a trusted home network with two computers, open **Plugins → XHSI → Settings** and add the display computer’s IPv4 address as a destination on UDP 49020. Save. Weather uses UDP 48003. Choose **Plugins → XHSI Weather → Request / Resend RADR**. Keep these ports private.
+Load an aircraft in X-Plane. On a trusted home network with two computers, open **Plugins → XHSI → Settings** and add the display computer’s IPv4 address as a destination on UDP 49020. Save. Weather uses UDP 48003. Choose **Plugins → XHSI Weather → Request / Resend RADR**. If the display computer has an active firewall, allow those two UDP ports only from the simulator’s local IPv4 address. See the full installer README under Two computers. Keep these ports private. With X-Plane closed, you can set `Resources/plugins/xhsi-weather/mode.txt` on the simulator to `Automatic`, `Manual` or `Disabled`.
 
 Use **XHSI XP12 Community** in the applications menu if installed, or the launcher identified in the README. Check that the heading selection follows the cockpit. The title may still show Beta 3 RC3. Use the file hashes in the README to identify your build.
 
 ## Removal and recovery
 
-Close both programs. From the matching extracted folder use `bash install.sh --remove` for a full installation or `bash install.sh --restore` for the last scripted upgrade. Restore only returns to the most recent backup. On two computers follow the matching README on each machine.
+Close both programs. From the matching extracted folder use `bash install.sh --remove` for a full installation or `bash install.sh --restore` for the last scripted upgrade. Restore only returns to the most recent backup. On two computers follow the matching README on each machine. Undo any destination and firewall rules you added for XHSI when removing it.
 
-[Report a problem](https://github.com/Boricua66/XHSI-XP12/issues/new?template=community-problem.yml) with the ZIP filename, OS, X-Plane version, aircraft and what you saw. For two computers, include which one runs each part. Remove personal details from logs and screenshots.
+## Optional recording and playback
+
+From the installed XHSI folder with XHSI closed, choose one command. Use a new filename to avoid overwriting a recording. Close the instrument window to finish recording. Avoid File → Quit. Replay loops until closed. Only replay trusted files. 
+
+~~~bash
+java -jar XHSI-XP12-Community.jar --record flight.rec
+java -jar XHSI-XP12-Community.jar --replay flight.rec
+~~~
+
+[Report a problem](https://github.com/Boricua66/XHSI-XP12/issues/new?template=community-problem.yml) with the ZIP filename, OS, X-Plane version, aircraft and what you saw. For two computers, include which one runs each part. Remove personal details from logs and screenshots. Reporting on GitHub requires an account. Prefer the [forum thread](https://forums.x-plane.org/forums/topic/355072-xhsi-xp12-community-edition-beta-4-windows-x64-r4-and-linux-x64-rev09-full-installers-and-upgrades/)? Reply there with the same details.
 
 [Beta 4 limits](https://github.com/Boricua66/XHSI-XP12/releases/tag/v1.0-beta4-windows-r4-linux-rev09) · [Previous releases](https://github.com/Boricua66/XHSI-XP12/releases)
