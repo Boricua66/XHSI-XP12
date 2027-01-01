@@ -1,5 +1,8 @@
 # XHSI XP12 Community Edition
 
+> **[Beta 4 public beta upgrades • Windows x64 R4 and Linux x64 Rev09](https://github.com/Boricua66/XHSI-XP12/releases/tag/v1.0-beta4-windows-r4-linux-rev09)**
+> Windows requires RC3 Local or R3 Preview Local and Java 21 x64. Linux requires an existing working installation and graphical Java. Tested on Ubuntu 24.04 LTS. Use the matching platform ZIP and its enclosed README for installation and rollback. The older instructions below apply to earlier releases.
+
 XHSI puts cockpit instruments, navigation maps and weather radar in separate windows. It works with **X-Plane 12** on Windows x64 and Linux x64. This free, open-source edition is based on the original XHSI revision 457 and is independently maintained by Boricua66.
 
 | Platform | Download | Documentation |
