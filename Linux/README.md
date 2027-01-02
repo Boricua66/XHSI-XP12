@@ -46,9 +46,11 @@ On one computer choose both existing folders. On two computers upgrade the simul
 
 ## 4. Start and check
 
+Use **XHSI XP12 Community** in the applications menu if installed, or the launcher identified in the README.
+
 **A second computer does not require Instructor mode.** `REMOTE` tells the installer that X-Plane runs on another computer. It does not select the display mode.
 
-When you open XHSI on the display computer, go to **XHSI → Preferences → System → Menu settings control the displays for ...**
+In XHSI, go to **XHSI → Preferences → System → Menu settings control the displays for ...**
 
 - Choose **Pilot (standard X-Plane settings)** to follow the captain’s controls and use the stock 737-800 captain’s range and flight mode features.
 - Choose **Instructor (independent settings)** if you want to change the XHSI map range independently of the cockpit.
@@ -57,7 +59,7 @@ If you change the setting, click **OK** and restart XHSI.
 
 Load an aircraft in X-Plane. On a trusted home network with two computers, open **Plugins → XHSI → Settings** and add the display computer’s IPv4 address as a destination on UDP 49020. Save. Weather uses UDP 48003. Choose **Plugins → XHSI Weather → Request / Resend RADR**. If the display computer has an active firewall, allow those two UDP ports only from the simulator’s local IPv4 address. See the full installer README under Two computers. Keep these ports private. With X-Plane closed, you can set `Resources/plugins/xhsi-weather/mode.txt` on the simulator to `Automatic`, `Manual` or `Disabled`.
 
-Use **XHSI XP12 Community** in the applications menu if installed, or the launcher identified in the README. Check that the heading selection follows the cockpit. The title may still show Beta 3 RC3. Use the file hashes in the README to identify your build.
+Check that the heading selection follows the cockpit. The title may still show Beta 3 RC3. Use the file hashes in the README to identify your build.
 
 ## Removal and recovery
 
