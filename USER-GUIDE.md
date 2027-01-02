@@ -56,7 +56,7 @@ Load an aircraft in X-Plane. Start XHSI with the shortcut or `Launch-XHSI.cmd`.
 
 In **XHSI → Preferences → System**, find **Menu settings control the displays for ...**. Check this setting after an upgrade, too.
 
-- Choose **Pilot (standard X-Plane settings)** for the stock 737-800 captain’s display.
+- The stock 737-800 captain’s range and flight mode features require **Pilot (standard X-Plane settings)**.
 - Choose **Instructor (independent settings)** if you want to control the XHSI map range independently of the cockpit.
 
 If you change the setting, click **OK** and restart XHSI.
